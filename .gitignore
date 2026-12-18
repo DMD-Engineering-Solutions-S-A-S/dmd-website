@@ -1,0 +1,7 @@
+# Binarios y ejecutables temporales
+tailwindcss.exe
+
+# Archivos del sistema
+desktop.ini
+.DS_Store
+Thumbs.db
