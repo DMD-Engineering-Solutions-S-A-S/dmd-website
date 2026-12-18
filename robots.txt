@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /index1
+Disallow: /index2
+Disallow: /tools/
+
+Sitemap: https://dmd-engsolutions.com/sitemap.xml
